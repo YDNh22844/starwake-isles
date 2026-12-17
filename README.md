@@ -9,7 +9,7 @@ Windows x64 独立桌面游戏《星汐群岛》的公开版发布页（非官�
 请到本仓库的 [Releases](https://github.com/YDNh22844/starwake-isles/releases) 页面下载 **v0.1.1**：
 
 - `Starwake-Isles-v0.1.1-Windows-x64.zip`：完整便携包，**请完整解压到新文件夹**后再双击 `星汐群岛.exe`，保留同目录的 `resources` 等所有文件。
-- `星汐群岛-公开版-v0.1.1-安装或更新.exe`：离线安装/更新程序，可自动解压到用户目录并创建快捷方式。
+- `Starwake-Isles-v0.1.1-Windows-x64-Setup.exe`：离线安装/更新程序，可自动解压到用户目录并创建快捷方式。
 - 每个文件旁边的 `.sha256` 是校验文件；下载后可核对 SHA-256。
 
 程序未做代码签名，Windows 可能显示 SmartScreen 提示。
